@@ -1,4 +1,6 @@
-from engine.board import create_board
+from engine.board import create_board,display_board
 
 board = create_board()
-print(board)
+
+display_board(board)
+
